@@ -56,8 +56,8 @@ Comprehensive industrial automation repository containing PLC ladder logic progr
 
 ---
 
-## 📊 Cross-Platform Hardware Benchmarking
-Part of Phase 1 involved a comprehensive architectural comparison of the foundational MELSEC product families:
+## 📊 Cross-Platform Hardware Benchmarking (Referential)
+Architectural comparison of the foundational MELSEC product families:
 
 | Feature / Series | F Series (FX) | iQ-F Series | MELSEC-L Series | MELSEC-Q Series | MELSEC iQ-R Series |
 | :--- | :--- | :--- | :--- | :--- | :--- |
