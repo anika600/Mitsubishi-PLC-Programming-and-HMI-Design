@@ -26,11 +26,11 @@ To open, inspect, and run the ladder programs and HMI projects in this repositor
 
 ---
 
-## 💻 Summary of Completed Programs & Exercises
+## 💻 Programs & Exercises
 Comprehensive industrial automation repository containing PLC ladder logic programs (GX Works3) and HMI application screens (GT Designer3) engineered during an internship at Mitsubishi Electric India. Features 9+ automated sequences—including sequential mixers, interlocked motor controls, logic gate emulations, and an advanced bilingual alarm management system—simulated on the high-performance MELSEC iQ-R Series (R120 CPU) platform.
 
 ### 1. Core Logic & Control Sequences
-* **Exercise 1: Start-Stop Lamp Control** * *Concept:* Foundational self-holding (latching) circuit mimicking an electrical relay network without utilizing fixed `SET`/`RST` instructions. Operates via bit device mapping (`X0`/`X1` to `Y0`).
+* **Exercise 1: Start-Stop Lamp Control**  Concept: Foundational self-holding (latching) circuit mimicking an electrical relay network without utilizing fixed `SET`/`RST` instructions. Operates via bit device mapping (`X0`/`X1` to `Y0`).
 * **Exercise 2: Priority Determination System (Quiz Buzzer)**
   * *Concept:* Multi-input latching using a stringent programmatic mutual interlock. Once the first team hits their switch (`X0`, `X1`, or `X2`), it isolates competing branches via series Normally Closed (`NC`) contacts, locking in the shared buzzer (`Y3`).
 * **Exercise 3: Forward/Reverse Rotation Control of an Induction Motor**
